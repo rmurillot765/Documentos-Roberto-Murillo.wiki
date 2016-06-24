@@ -13,5 +13,4 @@ Para controlar la variedad se puede atenuar o amplificar la variedad.
 * Aamplificar -> se pueden contratar mas personal
 * Atenuar -> Imagen clara
 
-Ejemplo de documento PDF [PDF](https://www.dropbox.com/s/c3o9j46p71u25hh/Clase%208.pdf?dl=0)
 
